@@ -120,7 +120,6 @@ for epoch in range(epochs):
         #   2. Чтобы ошибка ПАДАЛА (спуск вниз), мы ставим минус перед learning_rate:
         #        * При GRAD_ab > 0: W_новый = W_старый - learning_rate * (+)  -> вес УМЕНЬШАЕТСЯ.
         #        * При GRAD_ab < 0: W_новый = W_старый - learning_rate * (-)  -> минус на минус даёт плюс, вес УВЕЛИЧИВАЕТСЯ.
-        #   *(Примечание: в старых учебниках пишут «delta = идеал - ответ», поэтому там знак уже перевёрнут и пишут «+ learning_rate»).*
         #
         # КАК ФОРМУЛА РАЗЛОЖЕНА В КОДЕ:
         #     weights_hidden_to_output  +=  -learning_rate  *  (delta_output @ np.transpose(hidden))
